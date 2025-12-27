@@ -1,0 +1,14 @@
+﻿@model IEnumerable<AcademicYear>
+
+<h2>Academic Years</h2>
+<a asp-action="Create">Add New</a>
+
+<table>
+    @foreach (var item in Model)
+    {
+        <tr>
+            <td>@item.YearName</td>
+            <td>@item.IsCurrent</td>
+        </tr>
+    }
+</table>

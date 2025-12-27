@@ -1,0 +1,7 @@
+﻿@model AcademicYear
+
+<form asp-action="Create" method="post">
+    <input asp-for="YearName" placeholder="2024-2025" />
+    <input asp-for="IsCurrent" type="checkbox" />
+    <button type="submit">Save</button>
+</form>
